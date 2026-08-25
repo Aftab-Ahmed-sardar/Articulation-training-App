@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment / secrets
+!.env.example
+!**/.env.example
+
+# Logs & OS
+*.log
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Backend
+backend/dist/
+backend/uploads/
+backend/coverage/
+
+# Mobile — Metro / JS
+mobile/.metro-health-check*
+*.jsbundle
+
+# Mobile — iOS
+mobile/ios/Pods/
+mobile/ios/build/
+mobile/ios/DerivedData/
+mobile/ios/**/xcuserdata/
+mobile/ios/**/*.xcuserstate
+mobile/ios/.xcode.env.local
+mobile/vendor/bundle/
+
+# Mobile — Android
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/local.properties
+mobile/android/.cxx/
+*.hprof
+*.iml
+.idea/
+
+# Keystores (keep the RN debug keystore)
+*.keystore
+!debug.keystore
+*.jks
+
+# Testing / coverage
+coverage/
+**/coverage/
+
+# Misc
+*.tmp
+.turbo/
+.cache/
+config.bat

@@ -1,0 +1,11 @@
+{
+  "name": "ai-interview-coach",
+  "private": true,
+  "description": "AI Interview Coach monorepo helpers",
+  "scripts": {
+    "setup:ai": "bash scripts/setup-local-ai.sh",
+    "backend": "npm --prefix backend run dev",
+    "mobile": "npm --prefix mobile start",
+    "check:ai": "curl -s http://127.0.0.1:3000/api/v1/health/ai || echo 'Start backend first: npm run backend'"
+  }
+}
